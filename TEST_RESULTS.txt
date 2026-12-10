@@ -1,0 +1,13 @@
+test_conflict (test_workflow.Tests.test_conflict) ... ok
+test_duplicate (test_workflow.Tests.test_duplicate) ... ok
+test_missing_evidence (test_workflow.Tests.test_missing_evidence) ... ok
+test_plan_not_resolution (test_workflow.Tests.test_plan_not_resolution) ... ok
+test_risk (test_workflow.Tests.test_risk) ... ok
+test_unknown (test_workflow.Tests.test_unknown) ... ok
+test_verified (test_workflow.Tests.test_verified) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.057s
+
+OK
+MCP SDK available: False
